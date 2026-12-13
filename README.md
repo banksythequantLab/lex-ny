@@ -1,5 +1,7 @@
 # Lex.NY
 
+[![Agent Phonebook](https://directory.banksyai.com/badge/lex-banksyai-com-lex-ny.svg)](https://directory.banksyai.com/a/lex-banksyai-com-lex-ny)
+
 > Every case. Every statute. Every cite verifiable.
 
 NY law research engine with mandatory citation RAG. Ask a question in plain English, get an answer where every factual claim is anchored to either (a) an indexed NY statute, (b) a real NY court decision retrieved by vector + citation-graph similarity, or (c) a live web source fetched in real time through Bright Data's Web Unlocker and SERP infrastructure. No invented law. No hallucinated case names.
